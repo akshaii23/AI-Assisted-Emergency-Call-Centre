@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Instrument+Sans:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #e9eef4;
+  --panel: #fff;
+  --ink: #14213d;
+  --mute: #5d6b82;
+  --line: #d8e0ea;
+}
+
+[data-theme="dark"] {
+  --bg: #0d1523;
+  --panel: #16213a;
+  --ink: #e8eefb;
+  --mute: #9aa9c4;
+  --line: #27365a;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: 'Instrument Sans', system-ui, sans-serif;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}

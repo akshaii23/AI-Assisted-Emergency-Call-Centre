@@ -1,0 +1,232 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.3, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Surface\AppData\Local\Python\pythoncore-3.14-64\python.exe
+cachedir: .pytest_cache
+rootdir: c:\Users\Surface\Downloads\Akashi (2)\Akashi\Akashi\ai-emergency-call-centre\backend
+configfile: pytest.ini
+plugins: anyio-4.14.1, locust-2.49.0
+collecting ... collected 76 items
+
+tests/test_stage7.py::TestDuplicateSimilarity::test_normalise_lowercases PASSED [  1%]
+tests/test_stage7.py::TestDuplicateSimilarity::test_normalise_strips_extra_whitespace PASSED [  2%]
+tests/test_stage7.py::TestDuplicateSimilarity::test_normalise_none_returns_empty PASSED [  3%]
+tests/test_stage7.py::TestDuplicateSimilarity::test_similarity_identical_strings PASSED [  5%]
+tests/test_stage7.py::TestDuplicateSimilarity::test_similarity_both_none PASSED [  6%]
+tests/test_stage7.py::TestDuplicateSimilarity::test_similarity_one_none PASSED [  7%]
+tests/test_stage7.py::TestDuplicateSimilarity::test_similarity_different_strings PASSED [  9%]
+tests/test_stage7.py::TestDuplicateSimilarity::test_similarity_very_similar_strings PASSED [ 10%]
+tests/test_stage7.py::TestDuplicateSimilarity::test_composite_score_above_threshold_for_duplicates PASSED [ 11%]
+tests/test_stage7.py::TestDuplicateSimilarity::test_composite_score_below_threshold_for_different PASSED [ 13%]
+tests/test_stage7.py::TestAnalyticsZeroFill::test_by_category_zero_fills_all_types PASSED [ 14%]
+tests/test_stage7.py::TestAnalyticsZeroFill::test_by_priority_zero_fills_all PASSED [ 15%]
+tests/test_stage7.py::TestAnalyticsZeroFill::test_by_status_zero_fills_all PASSED [ 17%]
+tests/test_stage7.py::TestDashboardSummarySchema::test_schema_accepts_valid_data PASSED [ 18%]
+tests/test_stage7.py::TestDashboardSummarySchema::test_schema_defaults_incident_queue_to_empty PASSED [ 19%]
+tests/test_stage7.py::TestIncidentFullSchema::test_possible_duplicate_field_defaults_to_none PASSED [ 21%]
+tests/test_stage7.py::TestIncidentFullSchema::test_possible_duplicate_summary_schema PASSED [ 22%]
+tests/test_stage7.py::TestRateLimiter::test_limiter_importable PASSED    [ 23%]
+tests/test_stage7.py::TestRateLimiter::test_limiter_is_slowapi_limiter PASSED [ 25%]
+tests/test_stage7.py::TestIncidentsFilterCoordinatesVerified::test_coordinates_verified_in_incidents_source PASSED [ 26%]
+tests/test_stage7.py::TestIncidentsFilterCoordinatesVerified::test_coordinates_verified_condition_applied PASSED [ 27%]
+tests/test_audio_utils.py::TestDetectMime::test_wav_header PASSED        [ 28%]
+tests/test_audio_utils.py::TestDetectMime::test_mp3_id3 PASSED           [ 30%]
+tests/test_audio_utils.py::TestDetectMime::test_mp3_sync_ffb PASSED      [ 31%]
+tests/test_audio_utils.py::TestDetectMime::test_mp3_sync_fff3 PASSED     [ 32%]
+tests/test_audio_utils.py::TestDetectMime::test_mp3_sync_fff2 PASSED     [ 34%]
+tests/test_audio_utils.py::TestDetectMime::test_ogg_header PASSED        [ 35%]
+tests/test_audio_utils.py::TestDetectMime::test_webm_header PASSED       [ 36%]
+tests/test_audio_utils.py::TestDetectMime::test_flac_header PASSED       [ 38%]
+tests/test_audio_utils.py::TestDetectMime::test_unknown_returns_octet_stream PASSED [ 39%]
+tests/test_audio_utils.py::TestDetectMime::test_empty_bytes_returns_octet_stream PASSED [ 40%]
+tests/test_audio_utils.py::TestDetectMime::test_wav_without_wave_marker_not_matched PASSED [ 42%]
+tests/test_audio_utils.py::TestValidateAudio::test_valid_wav_passes FAILED [ 43%]
+tests/test_audio_utils.py::TestValidateAudio::test_seek_called_after_read FAILED [ 44%]
+tests/test_audio_utils.py::TestValidateAudio::test_empty_file_raises FAILED [ 46%]
+tests/test_audio_utils.py::TestValidateAudio::test_oversized_file_raises FAILED [ 47%]
+tests/test_audio_utils.py::TestValidateAudio::test_wrong_mime_raises FAILED [ 48%]
+tests/test_audio_utils.py::TestValidateAudio::test_seek_called_even_on_empty_file FAILED [ 50%]
+tests/test_audio_utils.py::TestValidateAudio::test_seek_called_even_on_oversized_file FAILED [ 51%]
+tests/test_audio_utils.py::TestValidateAudio::test_multiple_allowed_mimes FAILED [ 52%]
+tests/test_audio_utils.py::TestValidateAudio::test_error_message_includes_allowed_types FAILED [ 53%]
+tests/test_json_parser.py::TestExtractJson::test_clean_json_string PASSED [ 55%]
+tests/test_json_parser.py::TestExtractJson::test_markdown_json_fence PASSED [ 56%]
+tests/test_json_parser.py::TestExtractJson::test_plain_code_fence PASSED [ 57%]
+tests/test_json_parser.py::TestExtractJson::test_json_embedded_in_prose PASSED [ 59%]
+tests/test_json_parser.py::TestExtractJson::test_fence_with_preamble PASSED [ 60%]
+tests/test_json_parser.py::TestExtractJson::test_nested_json PASSED      [ 61%]
+tests/test_json_parser.py::TestExtractJson::test_nested_json_in_prose PASSED [ 63%]
+tests/test_json_parser.py::TestExtractJson::test_raises_json_parse_error_on_garbage PASSED [ 64%]
+tests/test_json_parser.py::TestExtractJson::test_raises_json_parse_error_on_empty PASSED [ 65%]
+tests/test_json_parser.py::TestExtractJson::test_raises_json_parse_error_on_array PASSED [ 67%]
+tests/test_json_parser.py::TestBuildPartialAnalysis::test_returns_correct_incident_type PASSED [ 68%]
+tests/test_json_parser.py::TestBuildPartialAnalysis::test_needs_human_review_is_true PASSED [ 69%]
+tests/test_json_parser.py::TestBuildPartialAnalysis::test_priority_suggestion PASSED [ 71%]
+tests/test_json_parser.py::TestBuildPartialAnalysis::test_uncertainties_contain_error_message PASSED [ 72%]
+tests/test_json_parser.py::TestBuildPartialAnalysis::test_uncertainties_contain_raw_text PASSED [ 73%]
+tests/test_json_parser.py::TestBuildPartialAnalysis::test_raw_text_truncated_to_500_chars PASSED [ 75%]
+tests/test_json_parser.py::TestBuildPartialAnalysis::test_missing_information_set PASSED [ 76%]
+tests/test_json_parser.py::TestBuildPartialAnalysis::test_optional_fields_are_none PASSED [ 77%]
+tests/test_json_parser.py::TestBuildPartialAnalysis::test_summary_set PASSED [ 78%]
+tests/test_piper_service.py::TestPcmToWav::test_header_is_44_bytes PASSED [ 80%]
+tests/test_piper_service.py::TestPcmToWav::test_riff_magic PASSED        [ 81%]
+tests/test_piper_service.py::TestPcmToWav::test_fmt_chunk PASSED         [ 82%]
+tests/test_piper_service.py::TestPcmToWav::test_data_chunk_marker PASSED [ 84%]
+tests/test_piper_service.py::TestPcmToWav::test_file_size_field PASSED   [ 85%]
+tests/test_piper_service.py::TestPcmToWav::test_data_size_field PASSED   [ 86%]
+tests/test_piper_service.py::TestPcmToWav::test_sample_rate_field PASSED [ 88%]
+tests/test_piper_service.py::TestPcmToWav::test_channels_field PASSED    [ 89%]
+tests/test_piper_service.py::TestPcmToWav::test_bits_per_sample_field PASSED [ 90%]
+tests/test_piper_service.py::TestPcmToWav::test_pcm_data_appended_verbatim PASSED [ 92%]
+tests/test_piper_service.py::TestPcmToWav::test_total_length PASSED      [ 93%]
+tests/test_piper_service.py::TestPiperServiceSynthesise::test_returns_wav_bytes_on_success FAILED [ 94%]
+tests/test_piper_service.py::TestPiperServiceSynthesise::test_raises_on_nonzero_returncode FAILED [ 96%]
+tests/test_piper_service.py::TestPiperServiceSynthesise::test_raises_on_timeout FAILED [ 97%]
+tests/test_piper_service.py::TestPiperServiceSynthesise::test_raises_when_executable_not_found FAILED [ 98%]
+tests/test_piper_service.py::TestPiperServiceSynthesise::test_text_encoded_as_utf8 FAILED [100%]
+
+================================== FAILURES ===================================
+___________________ TestValidateAudio.test_valid_wav_passes ___________________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+________________ TestValidateAudio.test_seek_called_after_read ________________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+__________________ TestValidateAudio.test_empty_file_raises ___________________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+________________ TestValidateAudio.test_oversized_file_raises _________________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+__________________ TestValidateAudio.test_wrong_mime_raises ___________________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+____________ TestValidateAudio.test_seek_called_even_on_empty_file ____________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+__________ TestValidateAudio.test_seek_called_even_on_oversized_file __________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+________________ TestValidateAudio.test_multiple_allowed_mimes ________________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+_________ TestValidateAudio.test_error_message_includes_allowed_types _________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+________ TestPiperServiceSynthesise.test_returns_wav_bytes_on_success _________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+________ TestPiperServiceSynthesise.test_raises_on_nonzero_returncode _________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+______________ TestPiperServiceSynthesise.test_raises_on_timeout ______________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+______ TestPiperServiceSynthesise.test_raises_when_executable_not_found _______
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+____________ TestPiperServiceSynthesise.test_text_encoded_as_utf8 _____________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+============================== warnings summary ===============================
+..\..\..\..\..\..\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\Surface\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+tests\test_audio_utils.py:83
+  c:\Users\Surface\Downloads\Akashi (2)\Akashi\Akashi\ai-emergency-call-centre\backend\tests\test_audio_utils.py:83: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+tests\test_piper_service.py:95
+  c:\Users\Surface\Downloads\Akashi (2)\Akashi\Akashi\ai-emergency-call-centre\backend\tests\test_piper_service.py:95: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_audio_utils.py::TestValidateAudio::test_valid_wav_passes - ...
+FAILED tests/test_audio_utils.py::TestValidateAudio::test_seek_called_after_read
+FAILED tests/test_audio_utils.py::TestValidateAudio::test_empty_file_raises
+FAILED tests/test_audio_utils.py::TestValidateAudio::test_oversized_file_raises
+FAILED tests/test_audio_utils.py::TestValidateAudio::test_wrong_mime_raises
+FAILED tests/test_audio_utils.py::TestValidateAudio::test_seek_called_even_on_empty_file
+FAILED tests/test_audio_utils.py::TestValidateAudio::test_seek_called_even_on_oversized_file
+FAILED tests/test_audio_utils.py::TestValidateAudio::test_multiple_allowed_mimes
+FAILED tests/test_audio_utils.py::TestValidateAudio::test_error_message_includes_allowed_types
+FAILED tests/test_piper_service.py::TestPiperServiceSynthesise::test_returns_wav_bytes_on_success
+FAILED tests/test_piper_service.py::TestPiperServiceSynthesise::test_raises_on_nonzero_returncode
+FAILED tests/test_piper_service.py::TestPiperServiceSynthesise::test_raises_on_timeout
+FAILED tests/test_piper_service.py::TestPiperServiceSynthesise::test_raises_when_executable_not_found
+FAILED tests/test_piper_service.py::TestPiperServiceSynthesise::test_text_encoded_as_utf8
+================== 14 failed, 62 passed, 3 warnings in 2.19s ==================
+

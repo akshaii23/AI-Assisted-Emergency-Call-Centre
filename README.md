@@ -1,3 +1,15 @@
-# AI-Assisted Emergency Call Centre Management System
+# AI-Assisted Emergency Call Centre
 
-Documentation will be completed in Stage 9.
+An AI-powered emergency call centre project.
+
+## Project Structure
+
+- backend/
+- frontend/
+- database/
+- docs/
+- sample_data/
+
+## Technologies
+
+Add your project's technologies here.
